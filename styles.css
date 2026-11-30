@@ -107,7 +107,6 @@ h2 span,h2 em{color:#808080}p{max-width:72ch;text-wrap:pretty}p+p{margin-top:16p
 .footer{background:var(--ink);color:#bcbcbc}.footer-top{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid #484848;padding-block:32px}
 .footer-top p,.footer-top a:not(.brand){font-size:14px;line-height:24px}.footer-bottom{padding-block:24px;border-top:1px solid #484848;font-size:14px;line-height:24px}
 /* V2: reuse the approved card, typography and spacing tokens. */
-.preview-note{padding:12px var(--edge);background:var(--accent-soft);color:var(--ink);text-align:center;font-size:14px;line-height:24px}
 .modality-grid .text-link{margin-top:24px}
 .payment-preview{margin-top:24px}
 .scp-journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gutter);margin:var(--collection-space) 0 0;padding:0;list-style-position:inside}
